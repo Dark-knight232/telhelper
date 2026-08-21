@@ -1,0 +1,11 @@
+.env
+.telehelper.session
+session_name.session
+__pycache__/
+*.pyc
+the_book.db
+messages.json
+listings*.csv
+listings.csv
+.DS_Store
+Thumbs.db
